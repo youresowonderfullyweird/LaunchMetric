@@ -1,0 +1,277 @@
+{
+  "assumptions": {
+    "business": {
+      "name": "VoltGrid EV charging",
+      "idea": "VoltGrid EV charging",
+      "industry": "ev charging",
+      "business_model": "ev",
+      "location": "Chennai, India",
+      "currency": "INR",
+      "target_customer": "Potential local or online customers"
+    },
+    "market": {
+      "addressable_customers": {
+        "value": 25000,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "initial_monthly_demand": {
+        "value": 2200.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "monthly_demand_growth": {
+        "value": 0.035,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "max_monthly_orders": {
+        "value": 25000,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      }
+    },
+    "pricing": {
+      "average_order_value": {
+        "value": 18.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "orders_per_customer_per_month": {
+        "value": 80.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "discount_rate": {
+        "value": 0.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "price_elasticity": {
+        "value": 1.2,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      }
+    },
+    "costs": {
+      "monthly_rent": {
+        "value": 125000.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "monthly_salaries": {
+        "value": 350000.00000000006,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "monthly_utilities": {
+        "value": 50000.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "monthly_other_fixed_costs": {
+        "value": 50000.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "supply_cost_per_order": {
+        "value": 9.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "packaging_cost_per_order": {
+        "value": 0.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "delivery_cost_per_order": {
+        "value": 0.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "platform_commission_rate": {
+        "value": 0.03,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "monthly_cost_inflation": {
+        "value": 0.004,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      }
+    },
+    "funnel": {
+      "initial_customers": {
+        "value": 40,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "monthly_organic_leads": {
+        "value": 0.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "monthly_marketing_budget": {
+        "value": 150000.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "cost_per_paid_lead": {
+        "value": 45.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "conversion_rate": {
+        "value": 0.15,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "monthly_churn_rate": {
+        "value": 0.1,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      }
+    },
+    "capital": {
+      "initial_capital": {
+        "value": 5000000.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "setup_cost": {
+        "value": 1750000.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "minimum_cash_reserve": {
+        "value": 625000.0,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      }
+    },
+    "competition": {
+      "competitors": [
+        {
+          "name": "Budget alternative",
+          "positioning": "Low price",
+          "estimated_average_order_value": {
+            "value": 14.4,
+            "confidence": 0.2,
+            "rationale": "Hypothetical benchmark",
+            "evidence_ids": []
+          },
+          "estimated_market_share": {
+            "value": 0.25,
+            "confidence": 0.2,
+            "rationale": "Illustrative share, not measured",
+            "evidence_ids": []
+          }
+        },
+        {
+          "name": "Premium alternative",
+          "positioning": "Quality",
+          "estimated_average_order_value": {
+            "value": 23.400000000000002,
+            "confidence": 0.2,
+            "rationale": "Hypothetical benchmark",
+            "evidence_ids": []
+          },
+          "estimated_market_share": {
+            "value": 0.15,
+            "confidence": 0.2,
+            "rationale": "Illustrative share, not measured",
+            "evidence_ids": []
+          }
+        }
+      ],
+      "aggression": {
+        "value": 0.45,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "demand_impact_at_max_aggression": {
+        "value": 0.4,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      }
+    },
+    "uncertainty": {
+      "demand_volatility": {
+        "value": 0.2,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "price_volatility": {
+        "value": 0.05,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "supply_cost_volatility": {
+        "value": 0.15,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "conversion_volatility": {
+        "value": 0.15,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "churn_volatility": {
+        "value": 0.1,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      },
+      "competition_volatility": {
+        "value": 0.2,
+        "confidence": 0.25,
+        "rationale": "Illustrative ev template; requires local validation.",
+        "evidence_ids": []
+      }
+    },
+    "evidence": []
+  },
+  "overrides": {
+    "demand": null,
+    "price": null,
+    "marketing": null,
+    "supply_cost": null,
+    "competitor_aggression": null,
+    "capital": null
+  },
+  "events": [],
+  "seed": 42,
+  "runs": 1000
+}

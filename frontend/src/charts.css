@@ -1,0 +1,18 @@
+/* Dashboard chart presentation only. */
+.v6-charts .panel {background:#fff;border:1px solid #e8dcc5;border-radius:18px;box-shadow:0 8px 25px #5c46210b;padding:clamp(14px,2vw,24px);}
+.v6-charts .panel h2 {font-size:1.05rem;font-weight:750;letter-spacing:-.02em;color:#332c24;margin-bottom:8px;}
+.v6-charts .plot {height:clamp(270px,26vw,360px);}
+.accessible-chart {margin:0;min-width:0;}
+.accessible-chart figcaption {font-size:.78rem;color:#6e6252;line-height:1.55;margin:0 0 14px;overflow-wrap:anywhere;}
+.plot .recharts-cartesian-axis-tick-value {fill:#675c4e;font-size:11px;font-weight:500;}
+.plot .recharts-legend-item-text {font-size:12px;color:#51483d!important;}
+.plot .recharts-default-tooltip {background:#fff!important;border:1px solid #d6c29a!important;border-radius:12px!important;padding:12px 15px!important;box-shadow:0 8px 26px #352a2220;}
+.plot .recharts-tooltip-label {font-weight:700;color:#332c24;margin-bottom:6px!important;}
+.plot .recharts-tooltip-item {font-size:12px;}
+.plot .recharts-bar-rectangle path {stroke:#fff;stroke-width:1px;}
+.plot .recharts-sector {outline-offset:3px;}
+.donut-caption {font-size:11px;fill:#6e6252;}
+.donut-value {font-size:25px;font-weight:750;fill:#332c24;}
+.regional-donut {height:260px;}
+[data-contrast="high"] .plot .recharts-cartesian-axis-tick-value,[data-contrast="high"] .donut-caption,[data-contrast="high"] .donut-value {fill:#000;}
+@media(max-width:600px){.v6-charts .plot{height:260px}.plot .recharts-legend-item-text{font-size:11px}.v6-charts .panel{padding:12px}}

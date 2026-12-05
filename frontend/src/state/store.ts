@@ -1,0 +1,2 @@
+import {create} from 'zustand';import type {RequestData,Result} from '../types';
+export const useStore=create<{request:RequestData|null;result:Result|null;source:string;setRequest:(r:RequestData)=>void;setResult:(r:Result|null)=>void;setSource:(s:string)=>void}>(set=>({request:null,result:null,source:'Unverified estimates',setRequest:request=>set({request}),setResult:result=>set({result}),setSource:source=>set({source})}));

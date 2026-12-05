@@ -1,0 +1,16 @@
+export type Numeric={value:number;confidence:number;rationale:string;evidence_ids?:string[]};
+export type Evidence={id:string;field:string;source:string;url:string;date:string;value:number;unit:string;kind:string;notes:string};
+export type Competitor={name:string;positioning:string;estimated_average_order_value:Numeric;estimated_market_share:Numeric};
+export type Assumptions={idea_assessment?:{summary:string;dimensions:{dimension:string;status:"weak"|"uncertain"|"plausible";reason:string;validation_test:string}[]}|null;business:{name:string;idea:string;industry:string;business_model:string;location:string;currency:string;target_customer:string;problem?:string;expected_funding?:number;monthly_quantity?:number|null;business_type?:string};market:Record<string,Numeric>;pricing:Record<string,Numeric>;costs:Record<string,Numeric>;funnel:Record<string,Numeric>;capital:Record<string,Numeric>;competition:{competitors:Competitor[];aggression:Numeric;demand_impact_at_max_aggression:Numeric};uncertainty:Record<string,Numeric>;evidence:Evidence[]};
+export type Parameter='demand'|'price'|'marketing'|'supply_cost'|'competitor_aggression'|'capital';
+export type RequestData={assumptions:Assumptions;overrides:Partial<Record<Parameter,number>>;events:unknown[];seed:number;runs:500|1000};
+export type Scenario='best'|'realistic'|'worst';
+export type Series=Record<'cash'|'revenue'|'cost'|'profit'|'customers'|'units'|'unmet_units',number[]>;
+export type KPI={final_cash:number;total_revenue:number;total_profit:number;runway_months:number|null;break_even_month:number|null};
+export type Result={currency:string;scenarios:Record<Scenario,Series>;kpis:Record<Scenario,KPI>&{survival_probability:number;break_even_probability:number};montecarlo:{runs:number;bands:{cash:{p10:number[];p50:number[];p90:number[]}};monthly_survival_probability:number[];break_even_month_distribution:{monthly_counts:{month:number;count:number}[];never_count:number}};execution_time_ms:number};
+export type Risk={category?:string;id:string;title:string;severity:string;description:string;evidence:string[]};
+export type Tornado={label:string;low_impact:number;high_impact:number;sensitivity:number};
+export type Advice={id:string;title:string;rationale:string;verified_impact:number;proposed_overrides:Partial<Record<Parameter,number>>;impacts:{baseline_value:number;projected_value:number}[]};
+export type Bottleneck={bottleneck:string;month:number;description:string};
+export type Demo={request:RequestData;result:Result;risks:Risk[];tornado:Tornado[];recommendations:Advice[];bottleneck:Bottleneck|null;source:string};
+export type Project={id:string;name:string;created_at:string};

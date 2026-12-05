@@ -1,0 +1,4 @@
+month,customers,units,revenue,variable_cost,fixed_cost,marketing,new_customers,lost_customers
+2025-01,100,200,40000,20000,10000,5000,20,5
+2025-02,110,220,44000,22000,10000,5000,20,10
+2025-03,120,240,48000,24000,10000,5000,20,10
